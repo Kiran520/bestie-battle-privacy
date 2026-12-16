@@ -1,5 +1,6 @@
-# Bestie Battle privacy policy
+# Bestie Battle privacy and support
 
-Read it at https://kiran520.github.io/bestie-battle-privacy/
+- Privacy policy: https://kiran520.github.io/bestie-battle-privacy/
+- Support: https://kiran520.github.io/bestie-battle-privacy/support/
 
-For privacy questions, open an issue. Issues are public, so please leave out personal details.
+For questions, open an issue. Issues are public, so please leave out personal details.
